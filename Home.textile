@@ -1,4 +1,4 @@
-**# AIRLINE RESERVATION SYSTEM**
+<pre><code>**# AIRLINE RESERVATION SYSTEM**</code></pre>
 
 Airline Reservation System is a demo GUI application for the management of airlines.
 The project is based on **C++** programming language and **object oriented programming**. It is made on C++ CLR Windows Form (Visual Studio) on .NET Framework. Files are used in the project to keep the user and flight reservation data. 
