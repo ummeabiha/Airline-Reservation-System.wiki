@@ -11,3 +11,8 @@ The app allows the user to book and cancel flight tickets. Users will be provide
  
 
 ![concepts-oop](https://user-images.githubusercontent.com/98107411/192058504-37426722-c163-4f24-8f63-929bcd1cc45e.png)
+
+**PREVIEW OF THE APP:** 
+![Screenshot (846)](https://user-images.githubusercontent.com/98107411/193609413-3a0f620e-4c6e-405f-9b62-7b5f3a26ca85.png)
+
+
